@@ -1,6 +1,5 @@
 Audio signal processing for music applications written in python and C.
 
-How to use
 ----------
 
 In order to use these tools you have to install python (recommended 3.7.x) and the following modules: ipython, numpy, matplotlib, scipy, and cython. 
