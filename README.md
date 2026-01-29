@@ -5,7 +5,7 @@ How to use
 
 In order to use these tools you have to install python (recommended 3.7.x) and the following modules: ipython, numpy, matplotlib, scipy, and cython. 
 
-In Ubuntu (which we strongly recommend) in order to install all these modules it is as simple as typing in the Terminal:
+In Ubuntu in order to install all these modules it is as simple as typing in the Terminal:
 
 <code>$ sudo apt-get install python-dev ipython python-numpy python-matplotlib python-scipy cython</code>
 
