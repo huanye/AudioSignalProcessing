@@ -1,4 +1,4 @@
-Sound analysis/synthesis tools for music applications written in python (with a bit of C)
+Audio signal processing for music applications written in python and C.
 
 How to use
 ----------
